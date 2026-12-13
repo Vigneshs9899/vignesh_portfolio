@@ -785,6 +785,23 @@ footer {
     .navbar nav.active {
         display: flex;
     }
+
+    .hero-photo {
+    width: 260px;
+    height: 307px;
+    margin: 0 auto;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 19px;
+}
+
+.photo-light-line {
+    width: 100%;
+    height: 100%;
+}
 }
 
 /* ==============================
