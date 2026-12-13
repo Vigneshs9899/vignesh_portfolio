@@ -445,6 +445,34 @@ footer {
     .section-title {
         font-size: 29px;
     }
+
+     .hero-photo {
+        width: 260px;
+        height: 300px;
+        margin: 0 auto;
+        position: relative;
+        overflow: hidden;
+        border-radius: 19px;
+    }
+
+    .hero-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 19px;
+    }
+
+    .photo-light-line {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .photo-light-line rect {
+    stroke-width: 2;
+    filter: none;
+}
 }
 
 @media (max-width: 400px) {
@@ -460,6 +488,8 @@ footer {
     .social-links {
         gap: 15px;
     }
+
+    
 }
 
 
@@ -933,18 +963,16 @@ footer {
 
 
 .hero-photo {
-    position: relative;
-    display: flex;
-    border-radius: 24px;
+ position: relative;
+    overflow: hidden;
     isolation: isolate;
 }
 
 .photo-light-line {
-    position: absolute;
+position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    display: block;
     z-index: 3;
     pointer-events: none;
     overflow: hidden;
@@ -975,3 +1003,40 @@ footer {
 
 
 
+
+@media (max-width: 768px) {
+
+    .hero-photo {
+        width: 260px;
+        height: 300px;
+        position: relative;
+        flex: 0 0 260px;
+    }
+
+    .hero-photo img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border-radius: 19px;
+    }
+
+    .photo-light-line {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        margin: 0;
+        padding: 0;
+        transform: none;
+    }
+
+    .photo-light-line rect {
+        stroke-width: 2.5;
+        filter: none;
+    }
+}
